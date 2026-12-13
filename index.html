@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nordstrom Rewards - $500 Gift Card</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Jost & Inter for crisp, modern luxury retail typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        brand: ['Jost', 'sans-serif'],
+                    },
+                    colors: {
+                        charcoal: '#1E1E1E',
+                        taupe: '#EBE6E1',
+                        borderGray: '#EAEAEA',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-[#1c1c1c] antialiased min-h-screen flex flex-col items-center selection:bg-charcoal selection:text-white">
+
+    <!-- Main Mobile-First Container (Centered on larger viewports) -->
+    <main class="w-full max-w-[440px] px-5 pt-4 pb-10 flex flex-col items-center">
+        
+        <!-- 1. Top Navigation Header -->
+        <header class="w-full flex items-center justify-between pb-3.5 border-b border-[#EAEAEA]">
+            <a href="https://linkthem.net/aff_c?offer_id=1320&aff_id=208203" 
+               class="font-brand text-[21px] sm:text-[23px] font-normal tracking-[0.14em] text-[#1c1c1c] uppercase hover:opacity-80 transition-opacity">
+                NORDSTROM
+            </a>
+            <span class="bg-[#EBE6E1] text-[#222222] text-[10.5px] font-semibold tracking-[0.16em] uppercase px-4 py-1.5 rounded-full">
+                REWARDS
+            </span>
+        </header>
+
+        <!-- 2. Hero Gift Card Visual (Clickable to claim link) -->
+        <section class="w-full flex justify-center mt-6 mb-5">
+            <a href="https://linkthem.net/aff_c?offer_id=1320&aff_id=208203" 
+               aria-label="Claim $500 Nordstrom Gift Card"
+               class="group relative w-[275px] sm:w-[295px] aspect-[1.58/1] rounded-[16px] overflow-hidden shadow-[0_10px_25px_-5px_rgba(0,0,0,0.22)] bg-[#141414] block transition-transform duration-300 ease-out hover:scale-[1.02] active:scale-[0.99]">
+                
+                <!-- Procedural Dark Charcoal/Black Marble SVG Texture (Self-contained, zero external image dependency) -->
+                <svg class="absolute inset-0 w-full h-full object-cover" viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <!-- Organic marble turbulence filter -->
+                        <filter id="marble-veins" x="-10%" y="-10%" width="120%" height="120%">
+                            <feTurbulence type="fractalNoise" baseFrequency="0.018 0.032" numOctaves="5" seed="14" result="noise"/>
+                            <feColorMatrix type="matrix" values="
+                                0 0 0 0 0.25
+                                0 0 0 0 0.25
+                                0 0 0 0 0.26
+                                0 0 0 1.4 -0.45" in="noise" result="veinMask"/>
+                            <feGaussianBlur stdDeviation="0.8" in="veinMask" result="softVeins"/>
+                        </filter>
+                        <filter id="fine-cracks" x="0%" y="0%" width="100%" height="100%">
+                            <feTurbulence type="turbulence" baseFrequency="0.035" numOctaves="4" seed="42" result="turb"/>
+                            <feColorMatrix type="matrix" values="
+                                0 0 0 0 0.85
+                                0 0 0 0 0.85
+                                0 0 0 0 0.88
+                                0 0 0 3.2 -2.35" in="turb"/>
+                        </filter>
+                        <linearGradient id="darkBase" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#171717"/>
+                            <stop offset="50%" stop-color="#0d0d0d"/>
+                            <stop offset="100%" stop-color="#1c1c1c"/>
+                        </linearGradient>
+                        <radialGradient id="subtleSheen" cx="70%" cy="25%" r="65%">
+                            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+                            <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+                        </radialGradient>
+                    </defs>
+                    
+                    <!-- Base dark obsidian fill -->
+                    <rect width="400" height="250" fill="url(#darkBase)"/>
+                    <!-- Soft smoky marble clouds -->
+                    <rect width="400" height="250" filter="url(#marble-veins)" opacity="0.75"/>
+                    <!-- Crisp mineral veins -->
+                    <rect width="400" height="250" filter="url(#fine-cracks)" opacity="0.45"/>
+                    <!-- Diagonal natural marble fracture lines -->
+                    <path d="M-20,180 Q95,140 165,175 T360,95 T430,135" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.4"/>
+                    <path d="M40,-10 Q110,85 190,115 T310,260" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+                    <path d="M180,255 Q230,175 295,160 T415,40" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.2"/>
+                    <!-- Subtle surface highlight -->
+                    <rect width="400" height="250" fill="url(#subtleSheen)"/>
+                </svg>
+
+                <!-- Card Content Overlay -->
+                <div class="relative z-10 w-full h-full flex flex-col justify-between p-4 sm:p-5 select-none">
+                    <!-- Top-Right / Center-Right: $500 Value -->
+                    <div class="flex justify-end items-start pr-1 pt-0.5">
+                        <span class="text-white font-sans font-normal text-[30px] sm:text-[33px] leading-none mt-1.5 mr-0.5 drop-shadow-sm">$</span>
+                        <span class="text-white font-sans font-normal text-[64px] sm:text-[70px] leading-[0.92] tracking-[-0.03em] drop-shadow-sm">500</span>
+                    </div>
+
+                    <!-- Bottom-Left: NORDSTROM Brand Logo -->
+                    <div class="text-left pb-0.5">
+                        <span class="font-brand text-white text-[18px] sm:text-[19px] font-normal tracking-[0.14em] uppercase drop-shadow-sm">
+                            NORDSTROM
+                        </span>
+                    </div>
+                </div>
+            </a>
+        </section>
+
+        <!-- 3. Subtitle & Section Header -->
+        <section class="w-full text-center px-2">
+            <p class="text-[#767676] text-[14.5px] sm:text-[15px] leading-[1.45] font-normal max-w-[320px] mx-auto">
+                Complete a quick registration to unlock your $500 Nordstrom gift card.
+            </p>
+
+            <h1 class="mt-4 mb-3.5 text-[#1c1c1c] text-[11.5px] font-semibold tracking-[0.2em] uppercase">
+                HOW TO CLAIM
+            </h1>
+        </section>
+
+        <!-- 4. Step-by-Step Card List -->
+        <section aria-label="How to claim steps" class="w-full bg-white border border-[#E5E5E5] rounded-[4px] overflow-hidden shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+            
+            <!-- Step 1 -->
+            <div class="flex items-center px-4 py-3.5 border-b border-[#EAEAEA]">
+                <div class="w-8 h-8 shrink-0 bg-[#1E1E1E] text-white text-[13px] font-semibold flex items-center justify-center rounded-[2px]">
+                    1
+                </div>
+                <p class="ml-4 text-[#1c1c1c] text-[14.5px] font-semibold leading-snug">
+                    Click the button below
+                </p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="flex items-center px-4 py-3.5 border-b border-[#EAEAEA]">
+                <div class="w-8 h-8 shrink-0 bg-[#1E1E1E] text-white text-[13px] font-semibold flex items-center justify-center rounded-[2px]">
+                    2
+                </div>
+                <p class="ml-4 text-[#1c1c1c] text-[14.5px] font-semibold leading-snug">
+                    Enter your basic info
+                </p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="flex items-center px-4 py-3.5 border-b border-[#EAEAEA]">
+                <div class="w-8 h-8 shrink-0 bg-[#1E1E1E] text-white text-[13px] font-semibold flex items-center justify-center rounded-[2px]">
+                    3
+                </div>
+                <p class="ml-4 text-[#1c1c1c] text-[14.5px] font-semibold leading-[1.35]">
+                    Complete 3-5 deals (the more you complete the more you earn)
+                </p>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="flex items-center px-4 py-3.5">
+                <div class="w-8 h-8 shrink-0 bg-[#1E1E1E] text-white text-[13px] font-semibold flex items-center justify-center rounded-[2px]">
+                    4
+                </div>
+                <p class="ml-4 text-[#1c1c1c] text-[14.5px] font-semibold leading-snug">
+                    Claim your Nordstrom gift card
+                </p>
+            </div>
+
+        </section>
+
+        <!-- 5. Primary Call-to-Action Button -->
+        <section class="w-full mt-6">
+            <a id="claim-cta-btn"
+               href="https://linkthem.net/aff_c?offer_id=1320&aff_id=208203"
+               class="w-full block bg-[#222222] hover:bg-[#111111] active:bg-black text-white text-center text-[13.5px] font-semibold tracking-[0.18em] uppercase py-[17px] px-6 rounded-[2px] shadow-sm transition-all duration-200 active:scale-[0.99]">
+                CLAIM YOUR REWARD
+            </a>
+        </section>
+
+        <!-- 6. Footer Notes -->
+        <footer class="w-full text-center mt-4 space-y-2.5">
+            <p class="text-[#767676] text-[13px] font-normal">
+                Takes only a few minutes
+            </p>
+            <p class="text-[#9E9E9E] text-[10.5px] font-normal">
+                Not affiliated with Nordstrom.
+            </p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
